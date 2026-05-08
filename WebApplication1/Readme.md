@@ -1,10 +1,4 @@
-\# YourName\_BackendTest\_MidLevel
-
-
-
-\## 📌 專案說明
-
-本專案為學校後端工程師考核任務，實作 RESTful API 與 SQL Server 資料庫整合。
+\# Taira\_Yuma\_BackendTest\_MidLevel
 
 
 
@@ -56,7 +50,7 @@ git clone \[您的 GitHub URL]
 
 \# 2. 進入專案目錄
 
-cd YourName\_BackendTest\_MidLevel
+cd Taira\_Yuma\_BackendTest\_MidLevel
 
 
 
